@@ -1,0 +1,105 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    width: 100%;
+}
+.heading {
+    display: inline-block;
+    align-self: center;
+}
+nav {
+    background-color: rgb(252, 212, 212);
+    padding: 20px;
+    margin: 10px;
+    display: grid;
+    grid-template-columns: 15fr 1fr 1fr 1fr;
+}
+.searchbutton {
+    background-color: rgb(28, 83, 20);
+    color: white;
+}
+button {
+    height: 40px;
+    width: 80px;
+}
+.x , .searchbutton , input {
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+.x {
+    background-color: rgb(255, 0, 0);
+    color: white;
+    border-radius: 40px;
+    width: 45px;
+}
+input{
+    height: 40px;
+    padding-left: 10px;
+}
+.secondary {
+    margin: 20px;
+    width: 100%;
+}
+.secfirstline {
+    display: inline-block;
+}
+.secsecline {
+    position: absolute;
+    left: 90%;
+    height: 35px;
+    width: 100px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.container {
+    background-color: rgb(252, 212, 212);
+    margin: 10px;
+    padding: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.content {
+    height: 305px;
+    width : 350px;
+    border: 1px solid black;
+    background-color: white;
+    margin: 20px;
+    border-radius: 12px;
+    border: none;
+}
+img {
+    height: 230px;
+    width: 350px;
+    padding: 8px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.base {
+    display: inline-block;
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 5px;
+    color: white;
+}
+.level {
+    background-color: #3D3DED;
+}
+.time {
+    background-color: rgb(28, 83, 20);
+}
+.type {
+    background-color: #F55B5B;
+}
+.menu {
+    padding: 5px;
+}
+a {
+    text-decoration: none
+}
